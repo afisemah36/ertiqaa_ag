@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Irtiqaa Brand Colors -->
+    
+    <!-- Primary: Dark Blue -->
+    <color name="primary">#FF056299</color>
+    <color name="primary_dark">#FF044A73</color>
+    <color name="primary_light">#FF3A8ABF</color>
+    
+    <!-- Secondary: Dark Teal -->
+    <color name="secondary">#FF145253</color>
+    <color name="secondary_light">#FF1A6B6C</color>
+    
+    <!-- Accent: Beige-Gold -->
+    <color name="accent">#FF8E9F94</color>
+    <color name="accent_light">#FFA8B5AD</color>
+    
+    <!-- Surface Colors -->
+    <color name="background">#FFFEFEFE</color>
+    <color name="surface">#FFFEFEFE</color>
+    <color name="card">#FFFEFEFE</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FF145253</color>
+    <color name="text_secondary">#FF4A5E5F</color>
+    <color name="text_light">#FF8E9F94</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#FF145253</color>
+    <color name="warning">#FFD4A855</color>
+    <color name="error">#FFB84A4A</color>
+    <color name="info">#FF056299</color>
+</resources>

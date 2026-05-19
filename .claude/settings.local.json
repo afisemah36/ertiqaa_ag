@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:infosmile17.com)",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(grep -E \"\\\\.\\(dart|php\\)$\")",
+      "Bash(xargs grep -l \"quiz\\\\|seance\\\\|session\\\\|exercise\" -i)",
+      "Bash(xargs grep:*)",
+      "Bash(grep -n \"include.*pages\\\\|require.*pages\\\\|$page\\\\b\" c:/Users/afise/StudioProjects/irtiqaa_ag/backend/public/index.php)",
+      "Bash(find /c/Users/afise/StudioProjects/irtiqaa_ag/backend/database -type f -name *.sql)",
+      "Bash(xargs cat:*)",
+      "Bash(grep -E \"\\\\.\\(php|sql\\)$\")",
+      "Bash(grep -n \"CREATE TABLE.*seance\\\\|ALTER TABLE.*seance\" -i /c/Users/afise/StudioProjects/irtiqaa_ag/backend/migrations/*.sql)",
+      "Bash(grep -A 30 \"CREATE TABLE \\\\`v2_seances\\\\`\" \"/c/Users/afise/StudioProjects/irtiqaa_ag/backend/database/kuofkculearn \\(7\\).sql\")",
+      "Bash(grep -r \"formationTests\\\\|formation_tests\\\\|formationCalendar\\\\|formation_calendar\" c:/Users/afise/StudioProjects/irtiqaa_ag/lib/core/network --include=*.dart)",
+      "Bash(grep -r \"formationTests\\\\|formation/.*tests\\\\|formations/.*calendar\" c:/Users/afise/StudioProjects/irtiqaa_ag/backend --include=*.php)",
+      "WebFetch(domain:pub.dev)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(ls -la c:/Users/afise/StudioProjects/irtiqaa_ag/backend/public/pages/*.php)"
+    ]
+  }
+}
